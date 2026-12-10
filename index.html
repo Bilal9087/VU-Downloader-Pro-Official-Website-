@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VU Downloader Pro — Lecture &amp; Stream Download Manager for Windows</title>
+  <meta
+    name="description"
+    content="Download online lectures, MP4s, and .m3u8 streams on Windows with VU Downloader Pro. Batch queue, live speed/ETA, Referer/Cookies support &amp; browser extension."
+  />
+  <meta
+    name="keywords"
+    content="download vu lectures for offline study, vulms video lecture downloader windows, idm style download manager windows, m3u8 stream downloader windows app, batch video downloader with queue windows, video downloader with referer and cookies, browser video stream detector extension"
+  />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-sky-500 selection:text-white">
+
+  <!-- Navbar -->
+  <header class="sticky top-0 z-50 border-b border-slate-800/80 bg-slate-950/90 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5">
+      <a href="#" class="flex items-center gap-2.5">
+        <div class="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-br from-sky-500 to-emerald-500 font-bold text-slate-950">
+          VU
+        </div>
+        <div>
+          <span class="text-base font-bold tracking-tight text-white">VU Downloader Pro</span>
+          <span class="ml-1.5 rounded bg-sky-500/15 px-1.5 py-0.5 text-[10px] font-semibold text-sky-400">v4.0</span>
+        </div>
+      </a>
+
+      <nav class="hidden items-center gap-6 text-sm text-slate-300 md:flex">
+        <a href="#features" class="hover:text-white">Features</a>
+        <a href="#extension" class="hover:text-white">Browser Extension</a>
+        <a href="#setup" class="hover:text-white">Quick Setup</a>
+        <a href="#faq" class="hover:text-white">FAQ</a>
+      </nav>
+
+      <a
+        href="#download"
+        class="rounded-lg bg-emerald-500 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:bg-emerald-400"
+      >
+        Download Free
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden border-b border-slate-800/80 py-16 md:py-24">
+    <div class="mx-auto grid max-w-6xl items-center gap-12 px-4 lg:grid-cols-2">
+      <div>
+        <div class="mb-4 inline-flex items-center gap-2 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-xs font-medium text-emerald-300">
+          <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+          Windows 10 / 11 • IDM-Style Download Manager + Browser Bridge
+        </div>
+
+        <h1 class="text-3xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl">
+          Download Lectures &amp; Video Streams on Windows
+        </h1>
+
+        <p class="mt-4 text-base leading-relaxed text-slate-300 sm:text-lg">
+          VU Downloader Pro is a lightweight Windows download manager built for students and power users who want an IDM-style workflow. Add multiple lecture or video links to a batch queue, monitor real-time speed and ETA, pass custom Referer headers or cookies when needed, and send detected streams from Chrome or Edge straight to your desktop app.
+        </p>
+
+        <div id="download" class="mt-8 flex flex-wrap items-center gap-3">
+          <a
+            href="https://github.com/Bilal9087/VU-Downloader-Pro-Official-Website-/releases/download/v4.0/VU_Downloader_Pro.exe"
+            target="_blank"
+            rel="noopener"
+            class="inline-flex items-center gap-2 rounded-xl bg-emerald-500 px-6 py-3.5 text-sm font-bold text-slate-950 shadow-lg shadow-emerald-500/20 transition hover:bg-emerald-400"
+          >
+            ⬇ Download for Windows (.EXE)
+          </a>
+
+          <a
+            href="#extension"
+            class="inline-flex items-center gap-2 rounded-xl border border-slate-700 bg-slate-900 px-5 py-3.5 text-sm font-semibold text-slate-200 transition hover:border-sky-500 hover:text-white"
+          >
+            🧩 Get Browser Extension
+          </a>
+        </div>
+
+        <p class="mt-3 text-xs text-slate-400">
+          64-bit Windows • Local Bridge (<code class="text-slate-300">127.0.0.1:5055</code>) • Batch Queue &amp; Auto-Retry
+        </p>
+      </div>
+
+      <!-- Simulated IDM App Window Preview -->
+      <div class="rounded-2xl border border-slate-800 bg-slate-900/90 p-5 shadow-2xl">
+        <div class="mb-4 flex items-center justify-between border-b border-slate-800 pb-3">
+          <div class="flex items-center gap-2">
+            <span class="h-3 w-3 rounded-full bg-rose-500"></span>
+            <span class="h-3 w-3 rounded-full bg-amber-400"></span>
+            <span class="h-3 w-3 rounded-full bg-emerald-500"></span>
+            <span class="ml-2 text-xs font-semibold text-slate-300">VU Downloader Pro v4.0 — IDM Edition</span>
+          </div>
+          <span class="rounded bg-emerald-500/15 px-2 py-0.5 text-[11px] font-medium text-emerald-300">
+            ● Bridge Active (5055)
+          </span>
+        </div>
+
+        <div class="space-y-3 text-xs">
+          <div class="rounded-lg border border-slate-800 bg-slate-950 p-3">
+            <div class="text-slate-400">Active Stream URL</div>
+            <div class="mt-1 truncate font-mono text-sky-300">https://vulms.vu.edu.pk/Courses/CS201/Lecture_12_Pointers.m3u8</div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5">
+            <div class="rounded-lg border border-slate-800 bg-slate-950 p-2.5">
+              <span class="text-slate-400">Quality Preset</span>
+              <div class="mt-0.5 font-semibold text-white">720p (HD) • MP4</div>
+            </div>
+            <div class="rounded-lg border border-slate-800 bg-slate-950 p-2.5">
+              <span class="text-slate-400">Auth / Header</span>
+              <div class="mt-0.5 font-semibold text-emerald-400">Referer + Cookies Ready</div>
+            </div>
+          </div>
+
+          <div class="rounded-lg border border-slate-800 bg-slate-950 p-3">
+            <div class="mb-1.5 flex justify-between text-[11px]">
+              <span class="font-semibold text-white">Download Queue (3 items)</span>
+              <span class="text-emerald-400">Speed: 2.4 MB/s • ETA: 00:18</span>
+            </div>
+            <div class="h-2.5 w-full overflow-hidden rounded-full bg-slate-800">
+              <div class="h-full w-[74%] rounded-full bg-gradient-to-r from-sky-500 to-emerald-400"></div>
+            </div>
+            <div class="mt-2 space-y-1 font-mono text-[11px] text-slate-400">
+              <div class="text-slate-200">1. CS201_Lecture_12.mp4 (74.0%)</div>
+              <div>2. CS201_Lecture_13.mp4 (Queued)</div>
+              <div>3. CS201_Lecture_14.mp4 (Queued)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Grid -->
+  <section id="features" class="border-b border-slate-800/80 py-16">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="max-w-2xl">
+        <h2 class="text-2xl font-bold text-white sm:text-3xl">IDM-Style Features for Lectures, MP4 &amp; M3U8 Streams</h2>
+        <p class="mt-2 text-sm text-slate-400 sm:text-base">
+          Designed for offline study lectures, batch video downloads, and browser stream capture on Windows.
+        </p>
+      </div>
+
+      <div class="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-xl border border-slate-800 bg-slate-900/60 p-5">
+          <div class="text-lg font-bold text-sky-400">📋 Batch Download Queue</div>
+          <p class="mt-2 text-sm text-slate-300">
+            Queue multiple lecture or video links at once and download them one after another automatically.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-slate-800 bg-slate-900/60 p-5">
+          <div class="text-lg font-bold text-emerald-400">⚡ Live Speed, ETA &amp; Cancel</div>
+          <p class="mt-2 text-sm text-slate-300">
+            Monitor percentage progress, transfer speed, remaining time, and cancel active downloads cleanly.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-slate-800 bg-slate-900/60 p-5">
+          <div class="text-lg font-bold text-amber-400">🍪 Referer &amp; Cookies Support</div>
+          <p class="mt-2 text-sm text-slate-300">
+            Attach custom <code class="text-slate-200">Referer</code> URLs and <code class="text-slate-200">cookies.txt</code> files when a portal requires page context or login session.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-slate-800 bg-slate-900/60 p-5">
+          <div class="text-lg font-bold text-purple-400">🎞 Quality &amp; Audio Presets</div>
+          <p class="mt-2 text-sm text-slate-300">
+            Pick 360p (Low Data), 480p, 720p HD, 1080p Full HD, or Audio-Only extraction based on your storage and data plan.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-slate-800 bg-slate-900/60 p-5">
+          <div class="text-lg font-bold text-rose-400">🔄 Auto-Retry on Slow Nets</div>
+          <p class="mt-2 text-sm text-slate-300">
+            Built-in socket and fragment retries help complete downloads reliably on slower or fluctuating Wi-Fi links.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-slate-800 bg-slate-900/60 p-5">
+          <div class="text-lg font-bold text-cyan-400">🧩 Browser Stream Detector</div>
+          <p class="mt-2 text-sm text-slate-300">
+            Companion extension detects <code class="text-slate-200">.m3u8</code>, <code class="text-slate-200">.mp4</code>, <code class="text-slate-200">.mpd</code>, and <code class="text-slate-200">.webm</code> streams and sends them to the desktop app.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Browser Extension Section -->
+  <section id="extension" class="border-b border-slate-800/80 bg-slate-900/30 py-16">
+    <div class="mx-auto max-w-6xl px-4">
+      <div class="grid items-center gap-10 lg:grid-cols-2">
+        <div>
+          <span class="rounded-md bg-sky-500/15 px-2.5 py-1 text-xs font-semibold text-sky-400">Companion Add-on</span>
+          <h2 class="mt-3 text-2xl font-bold text-white sm:text-3xl">Chrome &amp; Edge Video Stream Extension</h2>
+          <p class="mt-3 text-sm leading-relaxed text-slate-300 sm:text-base">
+            Capture media streams and send page URLs with their active tab Referer directly into VU Downloader Pro's queue over <code class="text-sky-300">127.0.0.1:5055</code>.
+          </p>
+
+          <ul class="mt-5 space-y-2.5 text-sm text-slate-300">
+            <li>✅ Detects <code class="text-sky-300">.mp4</code>, <code class="text-sky-300">.m3u8</code>, <code class="text-sky-300">.mpd</code>, and <code class="text-sky-300">.webm</code> streams</li>
+            <li>✅ One-click <strong>Send Current Page URL</strong> button for supported video pages</li>
+            <li>✅ Passes active tab <strong>Referer URL</strong> automatically</li>
+          </ul>
+        </div>
+
+        <div id="setup" class="rounded-2xl border border-slate-800 bg-slate-950 p-6">
+          <h3 class="text-base font-bold text-white">3-Step Quick Installation</h3>
+          <ol class="mt-4 space-y-3 text-sm text-slate-300">
+            <li class="rounded-lg border border-slate-800/90 bg-slate-900/70 p-3">
+              <strong class="text-emerald-400">Step 1:</strong> Run <code class="text-white">VU_Downloader_Pro.exe</code> and verify <em>Bridge Active (127.0.0.1:5055)</em> appears at the top.
+            </li>
+            <li class="rounded-lg border border-slate-800/90 bg-slate-900/70 p-3">
+              <strong class="text-sky-400">Step 2:</strong> Extract <code class="text-white">vu-extension.zip</code>, open <code class="text-white">chrome://extensions</code>, enable <strong>Developer mode</strong>, and click <strong>Load unpacked</strong>.
+            </li>
+            <li class="rounded-lg border border-slate-800/90 bg-slate-900/70 p-3">
+              <strong class="text-amber-400">Step 3:</strong> Play your video or lecture, open the extension popup, and click <strong>Send to VU App</strong>.
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="py-16">
+    <div class="mx-auto max-w-4xl px-4">
+      <h2 class="text-2xl font-bold text-white">Frequently Asked Questions</h2>
+      <div class="mt-6 space-y-4">
+        <div class="rounded-xl border border-slate-800 bg-slate-900/50 p-4">
+          <h3 class="font-semibold text-white">How do I download VU lectures for offline study on Windows?</h3>
+          <p class="mt-1 text-sm text-slate-300">
+            Paste the lecture or stream link into VU Downloader Pro, choose your preferred quality (such as 360p or 720p), set a save folder, and start the queue.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-slate-800 bg-slate-900/50 p-4">
+          <h3 class="font-semibold text-white">How do I download .m3u8 streams or use custom Referer and cookies?</h3>
+          <p class="mt-1 text-sm text-slate-300">
+            Enter the <code class="text-slate-200">.m3u8</code> or video URL, fill in the <strong>Referer URL</strong> field with the host page address, and select a Netscape <code class="text-slate-200">cookies.txt</code> file if session authentication is required.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-slate-800 bg-slate-900/50 p-4">
+          <h3 class="font-semibold text-white">When is FFmpeg required?</h3>
+          <p class="mt-1 text-sm text-slate-300">
+            720p and lower presets often work directly, while merging separate 1080p video/audio streams or converting audio to MP3 requires <code class="text-slate-200">ffmpeg.exe</code> available in the app directory or system PATH.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 py-8 text-center text-xs text-slate-400">
+    <div class="mx-auto max-w-6xl px-4">
+      <p>VU Downloader Pro • Built by Muhammed Bilal</p>
+      <p class="mt-1">For personal study lectures and authorized media downloads only.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
